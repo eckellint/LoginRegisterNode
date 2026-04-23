@@ -1,0 +1,13 @@
+{
+  "name": "dynamic-auth-site",
+  "version": "1.0.0",
+  "description": "Stylish login/register with Node.js and file.json",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

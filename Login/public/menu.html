@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu utilisateur</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="loadUserIntoMenu()">
+  <div class="bg-bubbles">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="page-center">
+    <section class="card menu-card">
+      <div class="logo">U</div>
+      <h1 id="welcomeText" class="menu-title">Bienvenue</h1>
+      <div class="user-badge">
+        <strong>Email :</strong> <span id="emailText"></span>
+      </div>
+
+      <div class="menu-grid">
+        <div class="feature-box">
+          <h3>Profil</h3>
+          <p>Consulte les informations de ton compte et ton identité utilisateur.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>Activité</h3>
+          <p>Ajoute plus tard un historique de connexion ou des actions récentes.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>Paramètres</h3>
+          <p>Tu peux brancher ici des options comme thème, sécurité ou notifications.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>Évolution</h3>
+          <p>Cette page peut devenir ton vrai dashboard si tu veux aller plus loin.</p>
+        </div>
+      </div>
+
+      <button class="btn logout-btn" onclick="logout()">Déconnexion</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

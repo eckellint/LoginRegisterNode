@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inscription</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-bubbles">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="page-center">
+    <section class="card">
+      <div class="logo">R</div>
+      <h1 class="title">Créer un compte</h1>
+      <p class="subtitle">Rejoins une interface moderne, propre et dynamique.</p>
+
+      <div class="form-group">
+        <label class="label">Nom d'utilisateur</label>
+        <div class="input-wrap">
+          <input class="input" type="text" id="username" placeholder="Entre ton username">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="label">Adresse email</label>
+        <div class="input-wrap">
+          <input class="input" type="email" id="email" placeholder="Entre ton email">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="label">Mot de passe</label>
+        <div class="input-wrap">
+          <input class="input" type="password" id="password" placeholder="Entre ton mot de passe">
+          <button class="password-toggle" type="button" onclick="togglePassword('password', this)">Show</button>
+        </div>
+      </div>
+
+      <button class="btn" onclick="registerUser()">S'inscrire</button>
+
+      <div id="message" class="message"></div>
+
+      <p class="alt-text">
+        Déjà un compte ? <a class="link" href="login.html">Se connecter</a>
+      </p>
+
+      <p class="small-note">Version Node.js + JSON locale.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
